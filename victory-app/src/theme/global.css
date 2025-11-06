@@ -1,0 +1,42 @@
+/* Global look-and-feel overrides for a light theme with rounded corners */
+
+/* Ensure everything uses light colors regardless of OS preference */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+  }
+}
+
+/* Apply consistent 25px rounding across common components */
+ion-button {
+  --border-radius: var(--app-radius);
+  /* Force solid black buttons */
+  --background: #000000;
+  --background-hover: #1a1a1a;
+  --background-focused: #000000;
+  --background-activated: #000000;
+  --color: #ffffff;
+}
+
+ion-card,
+ion-item,
+ion-input,
+ion-textarea,
+ion-searchbar,
+ion-segment-button,
+ion-select,
+ion-select-popover {
+  --border-radius: var(--app-radius);
+}
+
+/* Page background/text safety */
+ion-content {
+  --background: var(--ion-background-color);
+  color: var(--ion-text-color);
+}
+
+ion-toolbar {
+  --background: var(--ion-toolbar-background);
+  --color: var(--ion-toolbar-color);
+}
+

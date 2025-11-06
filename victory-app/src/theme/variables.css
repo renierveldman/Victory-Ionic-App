@@ -1,0 +1,33 @@
+/* For information on how to create your own theme, please see:
+http://ionicframework.com/docs/theming/ */
+
+/* Light theme only */
+:root {
+  /* Base colors */
+  --ion-background-color: #ffffff;
+  --ion-text-color: #0a0a0a;
+
+  /* Primary set to black for buttons/etc. */
+  --ion-color-primary: #000000;
+  --ion-color-primary-rgb: 0, 0, 0;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #000000;
+  --ion-color-primary-tint: #1a1a1a;
+
+  /* Secondary as a dark gray accent */
+  --ion-color-secondary: #1a1a1a;
+  --ion-color-secondary-rgb: 26, 26, 26;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #141414;
+  --ion-color-secondary-tint: #2b2b2b;
+
+  /* Toolbar and item backgrounds aligned to light theme */
+  --ion-toolbar-background: #ffffff;
+  --ion-toolbar-color: #000000;
+  --ion-item-background: #ffffff;
+
+  /* Global radius token used in global.css */
+  --app-radius: 25px;
+}
